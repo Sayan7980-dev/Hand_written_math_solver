@@ -65,8 +65,8 @@ To run this project, you need:
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/Sayan7980-dev/Hand_written_digit_recognition.git](https://github.com/Sayan7980-dev/Hand_written_digit_recognition.git)
+   cd Hand_written_digit_recognition
    pip install -r requirements.txt
    ```
 
