@@ -1,0 +1,7 @@
+tensorflow
+opencv-python
+numpy
+matplotlib
+pillow
+gradio
+google-genai
